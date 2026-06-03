@@ -12,8 +12,8 @@ This implementation plan breaks down the LocalRAG Desktop application into 35 ma
 - [x] 1.2 Set up Python FastAPI backend project structure
 - [x] 1.3 Configure Vite build system for frontend
 - [x] 1.4 Set up development environment with hot reload
-- [~] 1.5 Configure cross-platform build scripts (Windows, macOS, Linux)
-- [~] 1.6 Set up dependency management (package.json, requirements.txt)
+- [x] 1.5 Configure cross-platform build scripts (Windows, macOS, Linux)
+- [x] 1.6 Set up dependency management (package.json, requirements.txt)
 - [~] 1.7 Initialize Git repository with .gitignore
 - [~] 1.8 Set up project documentation structure
 
